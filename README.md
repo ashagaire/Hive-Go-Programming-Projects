@@ -1,4 +1,3 @@
-
 # Go Module – Hive Helsinki
 
 This repository contains my projects and assignments completed during the **Go Module** at **Hive Helsinki**.
@@ -17,6 +16,12 @@ The topics covered included:
 - Reading and writing files
 - Data parsing
 - Basic web applications without JavaScript
+
+## Go Sprint
+
+Before starting the main Go Module projects, I completed a three-week Go Sprint to practise Go programming fundamentals and develop my problem-solving skills.
+
+The `go-sprint/` folder contains the exercises and assignments completed during this sprint.
 
 ## Projects and Assignments
 
@@ -43,4 +48,13 @@ Through these assignments, I gained practical experience in:
 
 ---
 
-*Part of my software development studies at Hive Helsinki.*
+go-module/
+├── README.md
+├── go-sprint/
+│ ├── arrays/
+│ ├── data types and variables/
+│ └── ...
+├── Art (ASCII)/
+├── Itinerary Note Formatter/
+
+_Part of my software development studies at Hive Helsinki._
