@@ -17,43 +17,67 @@ The topics covered included:
 - Data parsing
 - Basic web applications without JavaScript
 
-## Go Sprint
+## Repository Contents
 
-Before starting the main Go Module projects, I completed a three-week Go Sprint to practise Go programming fundamentals and develop my problem-solving skills.
+### 1. Go Primer
 
-The `go-sprint/` folder contains the exercises and assignments completed during this sprint.
+The `go-primer/` folder contains assignments focused on understanding Go fundamentals by reimplementing selected parts of the Go standard library.
 
-## Projects and Assignments
+The exercises involved implementing functionality related to:
 
-This repository contains the first set of projects from the Go Module. These were primarily individual assignments, where I independently worked on implementing the required functionality based on each project's specifications.
+- **Numbers and Bits:** Bit counting, hexadecimal operations, and integer parsing.
+- **Text:** Unicode, UTF-8 encoding and decoding, and string searching.
+- **Collections:** Slices, maps, sorting, linked lists, and formatting.
 
-The projects were also part of Hive Helsinki's peer-review process. I reviewed fellow students' projects, and my own projects were reviewed by other Hivers. This provided an opportunity to practise reviewing code, checking requirements, identifying issues, and learning from different approaches to solving problems.
+The main goal was to understand how Go works internally, explore edge cases, and learn to read and work with standard library documentation.
+
+I also wrote tests for the implemented packages to verify their behaviour.
+
+### 2. Go Sprint
+
+The `go-sprint/` folder contains assignments completed during a three-week Go Sprint before starting the main Go Module projects.
+
+This sprint focused on practising Go programming fundamentals, solving programming challenges, and building confidence in using Go through hands-on exercises.
+
+### 3. Go Module Projects
+
+This section contains individual projects completed during the Go Module.
+
+I independently implemented the required functionality based on each project's specifications.
+
+The projects were part of Hive Helsinki's peer-review process. I reviewed fellow students' projects, and my own projects were reviewed by other Hivers. This provided an opportunity to practise code reviews, check requirements, identify issues, and learn from different approaches to solving problems.
 
 ## Learning Objectives
 
-Through these assignments, I gained practical experience in:
+Through these assignments and projects, I gained practical experience in:
 
-- Writing Go programs using the Go Standard Library.
-- Breaking down programming problems into smaller, manageable tasks.
+- Writing Go programs using the Go language and its standard library.
+- Understanding how Go handles numbers, strings, UTF-8, slices, and maps.
+- Writing and testing reusable Go packages.
 - Working with files, directories, and command-line inputs.
 - Processing and parsing different types of data.
-- Implementing algorithms and developing problem-solving skills.
-- Reading, reviewing, and evaluating other developers' code through peer reviews.
+- Breaking down complex programming problems into smaller tasks.
+- Reviewing and evaluating other developers' code through peer reviews.
 
 ## Technologies
 
 - **Language:** Go (Golang)
-- **Libraries:** Go Standard Library
+- **Tools:** Go Modules, Go testing tools
+- **Libraries:** Go Standard Library (where permitted by assignment requirements)
 - **Development approach:** Individual assignments and peer reviews
 
 ---
 
 go-module/
 ├── README.md
-├── go-sprint/
+├── Go Sprint/
 │ ├── arrays/
 │ ├── data types and variables/
 │ └── ...
+├── Go Primer/
+│ ├── numbers and bits/
+│ ├── text/
+│ └── collections, methods and interfaces
 ├── Art (ASCII)/
 ├── Itinerary Note Formatter/
 
