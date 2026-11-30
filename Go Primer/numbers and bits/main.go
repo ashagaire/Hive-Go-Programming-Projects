@@ -6,6 +6,5 @@ import (
 )
 
 func main() {
-	input := uint32(1 << 31)
-	fmt.Println(mybits.OneCount32(input))
+	fmt.Println(mybits.RotateLeft32(939524241,4))
 }
