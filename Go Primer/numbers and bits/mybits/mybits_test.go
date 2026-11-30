@@ -72,3 +72,25 @@ func TestRotateLeft32(t *testing.T) {
 		}
 	}
 }
+
+func TestReverse32(t *testing.T){
+	tests:= []uint32{0x00000000,0x00000001,0x000000FF,0x00000012,0x12345678,0xAABBCCDD,0xFFFFFFFF,0x80000000}
+	for _, tt:= range tests{
+		got := Reverse32(tt)
+		want := bits.Reverse32(tt )
+		if got != want {
+			t.Errorf("Reverse32(%d) = %d; want %d",tt, got, want)
+		}
+	}
+}
+
+func TestReverseBytes32(t *testing.T){
+	tests:= []uint32{0x00000000,0x00000001,0x000000FF,0x00000012,0x12345678,0xAABBCCDD,0xFFFFFFFF,0x80000000}
+	for _, tt:= range tests{
+		got := ReverseBytes32(tt)
+		want := bits.ReverseBytes32(tt )
+		if got != want {
+			t.Errorf("ReverseBytes32(%d) = %d; want %d",tt, got, want)
+		}
+	}
+}

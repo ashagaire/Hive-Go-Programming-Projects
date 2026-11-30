@@ -6,5 +6,5 @@ import (
 )
 
 func main() {
-	fmt.Println(mybits.RotateLeft32(939524241,4))
+	fmt.Println(mybits.Reverse32(0x00000000))
 }
